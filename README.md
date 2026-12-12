@@ -1,0 +1,2 @@
+# Magesh-Dictionary
+Magesh Dictionary
